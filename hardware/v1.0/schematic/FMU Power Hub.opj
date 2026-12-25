@@ -1,0 +1,218 @@
+(ExpressProject "FMU Power Hub"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "24.1 P001 (4234998)  [9/4/2024]-[12/25/26]")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "..\allergo project\library\01_symbols\pca9685pw.olb"
+        (Type "Schematic Library")))
+    ("Allegro Netlist Directory" "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\fmu power hub.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (ANNOTATE_Scope "0")
+    (ANNOTATE_Mode "1")
+    (ANNOTATE_Action "0")
+    (Annotate_Page_Order "0")
+    (ANNOTATE_Reset_References_to_1 "FALSE")
+    (ANNOTATE_No_Page_Number_Change "FALSE")
+    (ANNOTATE_Property_Combine "{Value}{Source Package}{POWER_GROUP}")
+    (ANNOTATE_IncludeNonPrimitive "FALSE")
+    (ANNOTATE_PreserveDesignator "FALSE")
+    (ANNOTATE_PreserveUserEdits "FALSE")
+    (ANNOTATE_Refdes_Control_Required "FALSE")
+    (Update_Instace_for_External_Design "FALSE")
+    (Annotate_type "Default")
+    (width_pages "100")
+    (width_start "80")
+    (width_End "80")
+    (Netlist_TAB "0")
+    ("Create Allegro Netlist" "TRUE")
+    ("View Allegro Netlist Files" "FALSE")
+    ("Allegro Netlist Create DCF File" "FALSE")
+    ("Update Allegro Board" "FALSE")
+    ("Allegro Netlist Output Board File" ".\allegro\fmu power hub.brd")
+    ("Allegro Netlist Remove Etch" "FALSE")
+    ("Allegro Netlist Place Changed Component" "ALWAYS_REPLACE")
+    ("Allegro Netlist Open Board in Allegro" "ALLEGRO")
+    ("Allegro Setup Backup Versions" "3")
+    ("Allegro Setup Ignore Constraints" "FALSE")
+    ("Allegro Setup Part Type Length" "255")
+    ("Allegro Netlist Combine Property String" "PCB Footprint")
+    ("Allegro Netlist Ignore Fixed Property" "FALSE")
+    ("Allegro Netlist User Defined Property" "FALSE"))
+  (Folder "Layout"
+    (File ".\allegro\fmu power hub.brd"
+      (Type "Board File")
+      (OutputBoard ".\allegro\fmu power hub.brd")
+      (NetListPath ".\allegro")
+      (ActiveBoard "1")))
+  (Folder "Outputs"
+    (File ".\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "Referenced Projects")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs"
+    (File ".\allegro\netlist.log"
+      (Type "Log File")
+      (LogFile "c:\users\tiend\fmupowerhub\allegro\netlist.log"))
+    (File ".\allegro\netrev.lst"
+      (Type "Log File")
+      (LogFile "c:\users\tiend\fmupowerhub\allegro\netrev.lst"))
+    (File ".\allegro\eco.txt"
+      (Type "Log File")
+      (LogFile "c:\users\tiend\fmupowerhub\allegro\eco.txt")))
+  (PartMRUSelector
+    (3-2176325-5
+      (FullPartName "3-2176325-5.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\RESISTOR 0402 6K8.OLB")
+      (DeviceIndex "0"))
+    (GND
+      (LibraryName "C:\CADENCE\SPB_24.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (VCC
+      (LibraryName "C:\CADENCE\SPB_24.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (USBLC6-2SC6
+      (FullPartName "USBLC6-2SC6.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\USBLC6-2SC6.OLB")
+      (DeviceIndex "0"))
+    (SCHOTTKY
+      (FullPartName "SCHOTTKY.Normal")
+      (LibraryName "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\SS14.OLB")
+      (DeviceIndex "0"))
+    (3-2176337-1
+      (FullPartName "3-2176337-1.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\RESISTOR 0402 3K3.OLB")
+      (DeviceIndex "0"))
+    (CH340C
+      (FullPartName "CH340C.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\CH340C.OLB")
+      (DeviceIndex "0"))
+    (NPN
+      (FullPartName "NPN.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\TRANSISTOR S8050.OLB")
+      (DeviceIndex "0"))
+    (10155435-00011LF
+      (FullPartName "10155435-00011LF.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\USB TYPE C 16 PIN SMD.OLB")
+      (DeviceIndex "0"))
+    (ESP32-WROOM-32U
+      (FullPartName "ESP32-WROOM-32U.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\ESP32 WROOM 32U.OLB")
+      (DeviceIndex "0"))
+    (EEEFP1V331AP
+      (FullPartName "EEEFP1V331AP.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\ALUMINUM CAPACITOR 10X10.5 35V.OLB")
+      (DeviceIndex "0"))
+    (SM04B-SRSS-TBLFSN
+      (FullPartName "SM04B-SRSS-TBLFSN.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\SH1.0 4 PIN SMD.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-R
+      (LibraryName "C:\CADENCE\SPB_24.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (AT-0927-TT-2-R
+      (FullPartName "AT-0927-TT-2-R.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\PASSIVE BUZZER 9MM THT.OLB")
+      (DeviceIndex "0"))
+    (MMBT3904
+      (FullPartName "MMBT3904.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\MMBT3904.OLB")
+      (DeviceIndex "0"))
+    (W25Q128JVSIQ
+      (FullPartName "W25Q128JVSIQ.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\W25Q128.OLB")
+      (DeviceIndex "0"))
+    (SM05B-SRSS-TBLFSN
+      (FullPartName "SM05B-SRSS-TBLFSN.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\SH 1.0MM 5 PIN SMD.OLB")
+      (DeviceIndex "0"))
+    (RA-02_LORA
+      (FullPartName "RA-02_LORA.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\RA-02_LORA.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-L
+      (LibraryName "C:\CADENCE\SPB_24.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (CL05B104KO5NNNC
+      (FullPartName "CL05B104KO5NNNC.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.OLB")
+      (DeviceIndex "0"))
+    (PCA9685PW
+      (FullPartName "PCA9685PW.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\PCA9685PW.OLB")
+      (DeviceIndex "0"))
+    (L
+      (FullPartName "L.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\FERRITE BEADS 600 0603.OLB")
+      (DeviceIndex "0"))
+    (C_POLAR
+      (FullPartName "C_POLAR.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\CAPACITOR ELECTROLYTIC 100UF 35V.OLB")
+      (DeviceIndex "0"))
+    (ABM8-16000MHZ-10-B1U-T
+      (FullPartName "ABM8-16000MHZ-10-B1U-T.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\CRYSTAL 16MHZ 3225.OLB")
+      (DeviceIndex "0"))
+    (SM08B-SRSS-TBLFSN
+      (FullPartName "SM08B-SRSS-TBLFSN.Normal")
+      (LibraryName
+         "C:\USERS\TIEND\ALLERGO PROJECT\LIBRARY\01_SYMBOLS\SH1.0 8 PIN SMD.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" "C:\USERS\TIEND\FMUPOWERHUB\fmu power hub.dsn")
+      (Path "Design Resources" "C:\USERS\TIEND\FMUPOWERHUB\fmu power hub.dsn"
+         "HUB_POWER")
+      (Path "Design Resources" "Library")
+      (Path "Layout")
+      (Path "Outputs")
+      (Path "Logs")
+      (Select "Design Resources" "C:\USERS\TIEND\FMUPOWERHUB\fmu power hub.dsn"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 465"))
+      (Tab 0)))
+  (MPSSessionName "tiend")
+  (ISPCBBASICLICENSE "false"))

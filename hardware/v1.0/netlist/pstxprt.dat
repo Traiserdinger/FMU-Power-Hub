@@ -1,0 +1,1440 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 24.1.0 d001Dec-24-2026 at 11:13:15 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='FMU POWER HUB';
+ POST_TIME='Sep  4 2024 20:54:11';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'EEEFK1E221P_CAP_EEEFK1E221P_220 UF_CAP-000022':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS56133@ALUMINUM CAPACITOR 220UF 25V 8X10.5MM.EEEFK1E221P.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins56133@\aluminum capacitor 220uf 25v 8x10.5mm\.\eeefk1e221p.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins56133@\aluminum capacitor 220uf 25v 8x10.5mm\.\eeefk1e221p.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(350,50)',
+ SECTION='';
+
+PART_NAME
+ C11 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS75570@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins75570@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins75570@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(750,150)',
+ SECTION='';
+
+PART_NAME
+ C14 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS66910@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins66910@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins66910@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(680,250)',
+ SECTION='';
+
+PART_NAME
+ C15 'GRM155C80J106ME11D_CAPC1005X55N_10 UF_CAP-000027':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS66884@CERAMIC CAPACITOR 10UF 0402.GRM155C80J106ME11D.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins66884@\ceramic capacitor 10uf 0402\.\grm155c80j106me11d.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins66884@\ceramic capacitor 10uf 0402\.\grm155c80j106me11d.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(720,250)',
+ SECTION='';
+
+PART_NAME
+ C16 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS58263@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins58263@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins58263@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(60,490)',
+ SECTION='';
+
+PART_NAME
+ C18 'CL05B104KO5NNNC_CAPC1005X55N_1 UF_CAP-000009':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS58235@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins58235@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins58235@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(20,490)',
+ SECTION='';
+
+PART_NAME
+ C19 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS73211@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins73211@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins73211@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(690,480)',
+ SECTION='';
+
+PART_NAME
+ C2 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS56158@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins56158@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins56158@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(390,60)',
+ SECTION='';
+
+PART_NAME
+ C21 '0603YC104KAZ2A_CAPC1608X90N_100 NF_CAP-000013':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7498@CAPACITOR 100NF 0603.0603YC104KAZ2A.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7498@\capacitor 100nf 0603\.\0603yc104kaz2a.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7498@\capacitor 100nf 0603\.\0603yc104kaz2a.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(330,60)',
+ SECTION='';
+
+PART_NAME
+ C22 '0603YC104KAZ2A_CAPC1608X90N_100 NF_CAP-000013':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7660@CAPACITOR 100NF 0603.0603YC104KAZ2A.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7660@\capacitor 100nf 0603\.\0603yc104kaz2a.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7660@\capacitor 100nf 0603\.\0603yc104kaz2a.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(520,130)',
+ SECTION='';
+
+PART_NAME
+ C23 '0603YC104KAZ2A_CAPC1005X55N_100 NF_CAP-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7614@CAPACITOR 100NF 0603.0603YC104KAZ2A.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7614@\capacitor 100nf 0603\.\0603yc104kaz2a.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7614@\capacitor 100nf 0603\.\0603yc104kaz2a.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(140,120)',
+ SECTION='';
+
+PART_NAME
+ C24 'C1608X5R1H105K080AB_CAPC1608X90N_1 UF_CAP-000014':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7630@CERAMIC CAPACITOR 0603 1UF 50V.C1608X5R1H105K080AB.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7630@\ceramic capacitor 0603 1uf 50v\.\c1608x5r1h105k080ab.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7630@\ceramic capacitor 0603 1uf 50v\.\c1608x5r1h105k080ab.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(280,120)',
+ SECTION='';
+
+PART_NAME
+ C25 '0603YC104KAZ2A_CAPC1005X55N_100 NF_CAP-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7742@CAPACITOR 100NF 0603.0603YC104KAZ2A.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7742@\capacitor 100nf 0603\.\0603yc104kaz2a.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7742@\capacitor 100nf 0603\.\0603yc104kaz2a.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(280,170)',
+ SECTION='';
+
+PART_NAME
+ C26 'EEEFP1V331AP_CAP_EEEFP1V331AP_330 UF_CAP-000021':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS51330@ALUMINUM CAPACITOR 10X10.5 35V.EEEFP1V331AP.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins51330@\aluminum capacitor 10x10.5 35v\.\eeefp1v331ap.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins51330@\aluminum capacitor 10x10.5 35v\.\eeefp1v331ap.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(50,200)',
+ SECTION='';
+
+PART_NAME
+ C27 '12105C106K4T2A_CAPC3225X270N_10 UF_CAP-000018':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7434@CERAMIC CAPACITOR 1210 10UF 50V.12105C106K4T2A.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7434@\ceramic capacitor 1210 10uf 50v\.\12105c106k4t2a.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7434@\ceramic capacitor 1210 10uf 50v\.\12105c106k4t2a.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(10,210)',
+ SECTION='';
+
+PART_NAME
+ C28 'C_POLAR_WCAP-PSHP_8X117DXL_100 UF_CAP-000028':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS52528@CAPACITOR ELECTROLYTIC 100UF 35V.C_POLAR.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins52528@\capacitor electrolytic 100uf 35v\.\c_polar.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins52528@\capacitor electrolytic 100uf 35v\.\c_polar.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(200,290)',
+ SECTION='';
+
+PART_NAME
+ C29 'T491A106K010ATAUTO_CAPC3216X110N_10 UF_CAP-000020':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS67839@TANTALUM CAPACITOR 10UF 1206.T491A106K010ATAUTO.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins67839@\tantalum capacitor 10uf 1206\.\t491a106k010atauto.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins67839@\tantalum capacitor 10uf 1206\.\t491a106k010atauto.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(330,310)',
+ SECTION='';
+
+PART_NAME
+ C3 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS51554@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins51554@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins51554@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,40)',
+ SECTION='';
+
+PART_NAME
+ C30 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS67855@CAPACITOR CERAMIC 100NF 16V 0402 CL05B104KO5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins67855@\capacitor ceramic 100nf 16v 0402 cl05b104ko5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins67855@\capacitor ceramic 100nf 16v 0402 cl05b104ko5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(370,310)',
+ SECTION='';
+
+PART_NAME
+ C31 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS50159@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins50159@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins50159@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,300)',
+ SECTION='';
+
+PART_NAME
+ C32 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS67879@CAPACITOR CERAMIC 100NF 16V 0402 CL05B104KO5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins67879@\capacitor ceramic 100nf 16v 0402 cl05b104ko5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins67879@\capacitor ceramic 100nf 16v 0402 cl05b104ko5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,310)',
+ SECTION='';
+
+PART_NAME
+ C33 'T491A106K010ATAUTO_CAPC3216X110N_10 UF_CAP-000020':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS67895@TANTALUM CAPACITOR 10UF 1206.T491A106K010ATAUTO.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins67895@\tantalum capacitor 10uf 1206\.\t491a106k010atauto.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins67895@\tantalum capacitor 10uf 1206\.\t491a106k010atauto.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(570,310)',
+ SECTION='';
+
+PART_NAME
+ C34 '12105C106K4T2A_CAPC3225X270N_10 UF_CAP-000018':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64579@CERAMIC CAPACITOR 1210 10UF 50V.12105C106K4T2A.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64579@\ceramic capacitor 1210 10uf 50v\.\12105c106k4t2a.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64579@\ceramic capacitor 1210 10uf 50v\.\12105c106k4t2a.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(20,480)',
+ SECTION='';
+
+PART_NAME
+ C35 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64595@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64595@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64595@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(60,480)',
+ SECTION='';
+
+PART_NAME
+ C36 'CL05B104KO5NNNC_CAPC1005X55N_10 NF_CAP-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64611@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64611@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64611@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(260,480)',
+ SECTION='';
+
+PART_NAME
+ C37 'CL32B226KAJNNWE_CAPC3225X270N_22 UF_CAP-000019':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64723@CAPACITOR 22UF 1210.CL32B226KAJNNWE.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64723@\capacitor 22uf 1210\.\cl32b226kajnnwe.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64723@\capacitor 22uf 1210\.\cl32b226kajnnwe.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(380,500)',
+ SECTION='';
+
+PART_NAME
+ C38 'CL32B226KAJNNWE_CAPC3225X270N_22 UF_CAP-000019':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64739@CAPACITOR 22UF 1210.CL32B226KAJNNWE.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64739@\capacitor 22uf 1210\.\cl32b226kajnnwe.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64739@\capacitor 22uf 1210\.\cl32b226kajnnwe.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,500)',
+ SECTION='';
+
+PART_NAME
+ C39 'CL05B104KO5NNNC_CAPC1005X55N_1 NF_CAP-000003':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64755@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64755@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64755@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(500,520)',
+ SECTION='';
+
+PART_NAME
+ C4 'C2012X5R1A226M125AB_CAPC2012X145N_22 UF_CAP-000017':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS58508@CERAMIC CAPACITOR 0805 22UF 10V.C2012X5R1A226M125AB.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins58508@\ceramic capacitor 0805 22uf 10v\.\c2012x5r1a226m125ab.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins58508@\ceramic capacitor 0805 22uf 10v\.\c2012x5r1a226m125ab.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(460,40)',
+ SECTION='';
+
+PART_NAME
+ C41 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64883@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64883@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64883@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(570,570)',
+ SECTION='';
+
+PART_NAME
+ C42 'CL05B104KO5NNNC_CAPC1005X55N_68 PF_CAP-000002':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64963@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64963@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64963@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(350,620)',
+ SECTION='';
+
+PART_NAME
+ C43 'CL05B104KO5NNNC_CAPC1005X55N_220 NF_CAP-000008':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS65003@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins65003@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins65003@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(400,660)',
+ SECTION='';
+
+PART_NAME
+ C44 'CL05B104KO5NNNC_CAPC1005X55N_1 UF_CAP-000009':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS86862@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins86862@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins86862@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(610,40)',
+ SECTION='';
+
+PART_NAME
+ C45 'CL05B104KO5NNNC_CAPC1005X55N_100 NF_CAP-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS88769@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins88769@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins88769@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1220,190)',
+ SECTION='';
+
+PART_NAME
+ C46 'CL05B104KO5NNNC_CAPC1005X55N_1 UF_CAP-000009':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS88785@CAPACITOR CERAMIC 10PF 50V 0402 CL05C100JB5NNNC.CL05B104KO5NNNC.NORMAL(SCH_1)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins88785@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins88785@\capacitor ceramic 10pf 50v 0402 cl05c100jb5nnnc\.\cl05b104ko5nnnc.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1260,190)',
+ SECTION='';
+
+PART_NAME
+ D1 '597-3305-607F_LEDC2012X70N_GREEN_DIO-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS73949@597-3305-607F.597-3305-607F.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins73949@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins73949@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,90)',
+ SECTION='';
+
+PART_NAME
+ D10 'SS34_0_DO-214AC_SS34_DIO-000005':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64707@TRUNG PX4 FLIGHT CONTROL.SS34_0.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64707@\trung px4 flight control\.\ss34_0.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64707@\trung px4 flight control\.\ss34_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(300,500)',
+ SECTION='';
+
+PART_NAME
+ D11 '597-3305-607F_LEDC2012X70N_BUCK LED_DIO-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64903@597-3305-607F.597-3305-607F.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64903@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64903@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(520,580)',
+ SECTION='';
+
+PART_NAME
+ D12 '597-3305-607F_LEDC2012X70N_GREEN_DIO-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS96990@597-3305-607F.597-3305-607F.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins96990@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins96990@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,170)',
+ SECTION='';
+
+PART_NAME
+ D13 'SCHOTTKY_DO-214AC_SS14_DIO-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS98694@SS14.SCHOTTKY.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins98694@ss14.\schottky.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins98694@ss14.\schottky.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1010,60)',
+ SECTION='';
+
+PART_NAME
+ D14 'SS34_0_DO-214AC_SS34_DIO-000005':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS99639@TRUNG PX4 FLIGHT CONTROL.SS34_0.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins99639@\trung px4 flight control\.\ss34_0.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins99639@\trung px4 flight control\.\ss34_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(520,480)',
+ SECTION='';
+
+PART_NAME
+ D2 '597-3305-607F_LEDC2012X70N_GREEN_DIO-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS73923@597-3305-607F.597-3305-607F.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins73923@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins73923@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,110)',
+ SECTION='';
+
+PART_NAME
+ D3 '597-3305-607F_LEDC2012X70N_GREEN_DIO-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS73897@597-3305-607F.597-3305-607F.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins73897@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins73897@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,130)',
+ SECTION='';
+
+PART_NAME
+ D4 '597-3305-607F_LEDC2012X70N_GREEN_DIO-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS73871@597-3305-607F.597-3305-607F.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins73871@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins73871@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,150)',
+ SECTION='';
+
+PART_NAME
+ D6 'SCHOTTKY_DO-214AC_SS14_DIO-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS76665@SS14.SCHOTTKY.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins76665@ss14.\schottky.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins76665@ss14.\schottky.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(680,30)',
+ SECTION='';
+
+PART_NAME
+ D7 'SMCJ26A_DIOM6959X245N_SMCJ26A_DIO-000013':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS49769@DIODE TVS SMCJ26A.SMCJ26A.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins49769@\diode tvs smcj26a\.\smcj26a.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins49769@\diode tvs smcj26a\.\smcj26a.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(50,300)',
+ SECTION='';
+
+PART_NAME
+ D8 'SMBJ26A_DIOM4336X265N_SMBJ26A_DIO-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS49794@DIODE TVS SMBJ26A.SMBJ26A.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins49794@\diode tvs smbj26a\.\smbj26a.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins49794@\diode tvs smbj26a\.\smbj26a.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(130,300)',
+ SECTION='';
+
+PART_NAME
+ D9 '597-3305-607F_LEDC2012X70N_MCU LED_DIO-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS67823@597-3305-607F.597-3305-607F.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins67823@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins67823@\597-3305-607f\.\597-3305-607f.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(640,300)',
+ SECTION='';
+
+PART_NAME
+ J1 'SM04B-SRSS-TBLFSN_JST_SM04B-SRSS-TBLFSN_MAVLINK_CON-000005':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS79168@SH1.0 4 PIN SMD.SM04B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins79168@\sh1.0 4 pin smd\.\sm04b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins79168@\sh1.0 4 pin smd\.\sm04b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,30)',
+ SECTION='';
+
+PART_NAME
+ J10 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO1_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS61111@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins61111@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins61111@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(490,220)',
+ SECTION='';
+
+PART_NAME
+ J11 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_ESC5_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS9142@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins9142@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins9142@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(700,220)',
+ SECTION='';
+
+PART_NAME
+ J12 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_ESC1_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS9054@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins9054@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins9054@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,220)',
+ SECTION='';
+
+PART_NAME
+ J14 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO5_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS61263@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins61263@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins61263@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,320)',
+ SECTION='';
+
+PART_NAME
+ J15 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO2_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS61149@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins61149@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins61149@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(490,320)',
+ SECTION='';
+
+PART_NAME
+ J16 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_ESC6_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS9180@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins9180@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins9180@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(700,320)',
+ SECTION='';
+
+PART_NAME
+ J17 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_ESC2_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS9076@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins9076@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins9076@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,320)',
+ SECTION='';
+
+PART_NAME
+ J18 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO6_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS61301@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins61301@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins61301@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,420)',
+ SECTION='';
+
+PART_NAME
+ J19 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO9_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS63025@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins63025@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins63025@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(150,220)',
+ SECTION='';
+
+PART_NAME
+ J2 'SM05B-SRSS-TBLFSN_JST_SM05B-SRSS-TBLFSN_PI CONNECTOR_CON-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS69928@SH 1.0MM 5 PIN SMD.SM05B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins69928@\sh 1.0mm 5 pin smd\.\sm05b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins69928@\sh 1.0mm 5 pin smd\.\sm05b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,30)',
+ SECTION='';
+
+PART_NAME
+ J20 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO3_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS61187@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins61187@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins61187@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(490,420)',
+ SECTION='';
+
+PART_NAME
+ J21 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_ESC7_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS48405@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins48405@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins48405@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(700,420)',
+ SECTION='';
+
+PART_NAME
+ J22 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_ESC3_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS9098@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins9098@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins9098@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,420)',
+ SECTION='';
+
+PART_NAME
+ J23 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO10_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS63264@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins63264@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins63264@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(150,330)',
+ SECTION='';
+
+PART_NAME
+ J24 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_ESC8_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS48443@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins48443@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins48443@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(700,520)',
+ SECTION='';
+
+PART_NAME
+ J25 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_ESC4_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS9120@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins9120@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins9120@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,520)',
+ SECTION='';
+
+PART_NAME
+ J27 '10155435-00011LF_AMPHENOL_10155435-00011LF_USB-C 16P_CON-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS87112@USB TYPE C 16 PIN SMD.10155435-00011LF.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins87112@\usb type c 16 pin smd\.\10155435-00011lf.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins87112@\usb type c 16 pin smd\.\10155435-00011lf.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,70)',
+ SECTION='';
+
+PART_NAME
+ J28 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO7_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS111365@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins111365@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins111365@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,530)',
+ SECTION='';
+
+PART_NAME
+ J29 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO8_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS111403@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins111403@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins111403@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(490,530)',
+ SECTION='';
+
+PART_NAME
+ J3 'SM08B-SRSS-TBLFSN_JST_SM08B-SRSS-TBLFSN_ESC CONTROL 2_CON-000008':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS52093@SH1.0 8 PIN SMD.SM08B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins52093@\sh1.0 8 pin smd\.\sm08b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins52093@\sh1.0 8 pin smd\.\sm08b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(580,40)',
+ SECTION='';
+
+PART_NAME
+ J4 'XT60PW-M_AMASS_XT60PW-M_BATTERY XT-60_CON-000013':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS8903@CONNECTOR XT60PW-M.XT60PW-M.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins8903@\connector xt60pw-m\.\xt60pw-m.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins8903@\connector xt60pw-m\.\xt60pw-m.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,20)',
+ SECTION='';
+
+PART_NAME
+ J5 'XT30UPB-M_AMASS_XT30UPB-M_XT30 MALE_CON-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS56108@CONNECTOR XT30UPB-M 2 PIN THT.XT30UPB-M.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins56108@\connector xt30upb-m 2 pin tht\.\xt30upb-m.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins56108@\connector xt30upb-m 2 pin tht\.\xt30upb-m.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(450,40)',
+ SECTION='';
+
+PART_NAME
+ J6 'SM08B-SRSS-TBLFSN_JST_SM08B-SRSS-TBLFSN_ESC CONTROL 1_CON-000008':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS50795@SH1.0 8 PIN SMD.SM08B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins50795@\sh1.0 8 pin smd\.\sm08b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins50795@\sh1.0 8 pin smd\.\sm08b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(690,40)',
+ SECTION='';
+
+PART_NAME
+ J7 'XT60PW-M_AMASS_XT60PW-M_MATEK XT-60_CON-000013':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS8943@CONNECTOR XT60PW-M.XT60PW-M.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins8943@\connector xt60pw-m\.\xt60pw-m.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins8943@\connector xt60pw-m\.\xt60pw-m.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,110)',
+ SECTION='';
+
+PART_NAME
+ J9 'SM03B-SRSS-TBLFSN_JST_SM03B-SRSS-TBLFSN_SERVO4_CON-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS61225@SH1.0 3 PIN SMD.SM03B-SRSS-TBLFSN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins61225@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins61225@\sh1.0 3 pin smd\.\sm03b-srss-tblfsn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,220)',
+ SECTION='';
+
+PART_NAME
+ L2 'IHLP2525CZER150M01_IND_IHLP2525CZER150M01_15 UH_IND-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64543@INDUCTOR 0630 IHLP2525CZER150M01.IHLP2525CZER150M01.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64543@\inductor 0630 ihlp2525czer150m01\.\ihlp2525czer150m01.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64543@\inductor 0630 ihlp2525czer150m01\.\ihlp2525czer150m01.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(330,460)',
+ SECTION='';
+
+PART_NAME
+ LS1 'AT-0927-TT-2-R_XDCR_AT-0927-TT-2-R_BUZZER_MSC-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS76640@PASSIVE BUZZER 9MM THT.AT-0927-TT-2-R.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins76640@\passive buzzer 9mm tht\.\at-0927-tt-2-r.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins76640@\passive buzzer 9mm tht\.\at-0927-tt-2-r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(720,20)',
+ SECTION='';
+
+PART_NAME
+ Q1 'MMBT3904_SOT23_MMBT3904_Q-000001':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS76613@MMBT3904.MMBT3904.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins76613@mmbt3904.\mmbt3904.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins76613@mmbt3904.\mmbt3904.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(720,50)',
+ SECTION='';
+
+PART_NAME
+ Q2 'NPN_SOT-23_S8050_Q-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS87380@TRANSISTOR S8050.NPN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins87380@\transistor s8050\.\npn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins87380@\transistor s8050\.\npn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1190,0)',
+ SECTION='';
+
+PART_NAME
+ Q3 'NPN_SOT-23_S8050_Q-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS87398@TRANSISTOR S8050.NPN.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins87398@\transistor s8050\.\npn.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins87398@\transistor s8050\.\npn.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1190,70)',
+ SECTION='';
+
+PART_NAME
+ R1 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS77296@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins77296@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins77296@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,230)',
+ SECTION='';
+
+PART_NAME
+ R14 '3-2176337-1_RESC1005X40N_10K_RES-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS71600@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins71600@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins71600@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,280)',
+ SECTION='';
+
+PART_NAME
+ R15 '3-2176337-1_RESC1005X40N_10K_RES-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS80143@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins80143@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins80143@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,300)',
+ SECTION='';
+
+PART_NAME
+ R16 '3-2176337-1_RESC1005X40N_4.7K_RES-000010':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS71757@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins71757@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins71757@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,320)',
+ SECTION='';
+
+PART_NAME
+ R17 '3-2176337-1_RESC1005X40N_4.7K_RES-000010':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS71954@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins71954@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins71954@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,340)',
+ SECTION='';
+
+PART_NAME
+ R18 '3-2176337-1_RESC1005X40N_4.7K_RES-000010':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS79957@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins79957@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins79957@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,360)',
+ SECTION='';
+
+PART_NAME
+ R19 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS59760@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins59760@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins59760@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,490)',
+ SECTION='';
+
+PART_NAME
+ R2 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS77147@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins77147@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page1_ins77147@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,340)',
+ SECTION='';
+
+PART_NAME
+ R20 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS59788@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins59788@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins59788@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,500)',
+ SECTION='';
+
+PART_NAME
+ R21 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS59816@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins59816@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins59816@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,510)',
+ SECTION='';
+
+PART_NAME
+ R22 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS59844@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins59844@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins59844@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,520)',
+ SECTION='';
+
+PART_NAME
+ R23 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS59872@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins59872@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins59872@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,530)',
+ SECTION='';
+
+PART_NAME
+ R24 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS60036@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins60036@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins60036@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,540)',
+ SECTION='';
+
+PART_NAME
+ R27 'CRA2512-FZ-R010ELF_RESC6432X90N_0.2M_RES-000033':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7450@SHUNT RESISTOR 0.01 2512.CRA2512-FZ-R010ELF.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7450@\shunt resistor 0.01 2512\.\cra2512-fz-r010elf.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7450@\shunt resistor 0.01 2512\.\cra2512-fz-r010elf.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(10,50)',
+ SECTION='';
+
+PART_NAME
+ R28 'CRA2512-FZ-R010ELF_RESC6432X90N_0.2M_RES-000033':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7466@SHUNT RESISTOR 0.01 2512.CRA2512-FZ-R010ELF.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7466@\shunt resistor 0.01 2512\.\cra2512-fz-r010elf.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7466@\shunt resistor 0.01 2512\.\cra2512-fz-r010elf.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(60,50)',
+ SECTION='';
+
+PART_NAME
+ R29 '3-2176337-1_RESC1005X40N_1K_RES-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS82035@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins82035@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins82035@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(650,70)',
+ SECTION='';
+
+PART_NAME
+ R30 '3-2176337-1_RESC1005X40N_1K_RES-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7566@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7566@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7566@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(90,100)',
+ SECTION='';
+
+PART_NAME
+ R31 '3-2176337-1_RESC1005X40N_1K_RES-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7598@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7598@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7598@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(470,110)',
+ SECTION='';
+
+PART_NAME
+ R32 '3-2176337-1_RESC1005X40N_1K_RES-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7688@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7688@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7688@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(230,140)',
+ SECTION='';
+
+PART_NAME
+ R33 'PE2512FKF070R015L_RESC6432X90N_1_RES-000022':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS49832@RESISTOR 2512 1 OHM.PE2512FKF070R015L.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins49832@\resistor 2512 1 ohm\.\pe2512fkf070r015l.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins49832@\resistor 2512 1 ohm\.\pe2512fkf070r015l.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(80,280)',
+ SECTION='';
+
+PART_NAME
+ R34 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS67775@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins67775@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins67775@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(600,280)',
+ SECTION='';
+
+PART_NAME
+ R35 '3-2176337-1_RESC1005X40N_10K_RES-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64787@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64787@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64787@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(460,510)',
+ SECTION='';
+
+PART_NAME
+ R36 '3-2176337-1_RESC1005X40N_1K_RES-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64803@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64803@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64803@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,510)',
+ SECTION='';
+
+PART_NAME
+ R37 '3-2176337-1_RESC1005X40N_180_RES-000005':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64919@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64919@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64919@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(400,590)',
+ SECTION='';
+
+PART_NAME
+ R38 '3-2176337-1_RESC1005X40N_3K_RES-000008':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64935@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64935@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64935@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(460,590)',
+ SECTION='';
+
+PART_NAME
+ R39 '3-2176337-1_RESC1005X40N_10K_RES-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS86838@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins86838@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins86838@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,20)',
+ SECTION='';
+
+PART_NAME
+ R40 '3-2176337-1_RESC1005X40N_10K_RES-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS86504@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins86504@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins86504@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(50,110)',
+ SECTION='';
+
+PART_NAME
+ R41 '3-2176337-1_RESC1005X40N_10K_RES-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS87426@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins87426@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins87426@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1130,20)',
+ SECTION='';
+
+PART_NAME
+ R42 '3-2176337-1_RESC1005X40N_10K_RES-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS87454@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins87454@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins87454@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1130,90)',
+ SECTION='';
+
+PART_NAME
+ R44 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS92359@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins92359@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins92359@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(340,180)',
+ SECTION='';
+
+PART_NAME
+ R45 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS93391@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins93391@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins93391@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(340,40)',
+ SECTION='';
+
+PART_NAME
+ R46 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS92825@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins92825@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins92825@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(340,70)',
+ SECTION='';
+
+PART_NAME
+ R47 '3-2176337-1_RESC1005X40N_1K_RES-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS95571@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins95571@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins95571@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,120)',
+ SECTION='';
+
+PART_NAME
+ R48 '3-2176337-1_RESC1005X40N_120_RES-000004':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS95982@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins95982@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins95982@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,130)',
+ SECTION='';
+
+PART_NAME
+ R49 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS97263@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins97263@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins97263@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(340,120)',
+ SECTION='';
+
+PART_NAME
+ R5 'RMCF0402FT100K_RESC1005X40N_100K_RES-000020':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS54157@RESISTOR 0402 100K OHM.RMCF0402FT100K.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins54157@\resistor 0402 100k ohm\.\rmcf0402ft100k.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins54157@\resistor 0402 100k ohm\.\rmcf0402ft100k.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(730,50)',
+ SECTION='';
+
+PART_NAME
+ R50 '3-2176337-1_RESC1005X40N_5.1K_RES-000011':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS97791@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins97791@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins97791@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(990,160)',
+ SECTION='';
+
+PART_NAME
+ R51 '3-2176337-1_RESC1005X40N_5.1K_RES-000011':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS98029@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins98029@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins98029@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(800,40)',
+ SECTION='';
+
+PART_NAME
+ R52 '3-2176337-1_RESC1005X40N_10K_RES-000012':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS103029@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins103029@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins103029@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(700,110)',
+ SECTION='';
+
+PART_NAME
+ R53 '3-2176325-5_RESC1105X40N_6.8K_RES-000032':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS102592@RESISTOR 0402 6K8.3-2176325-5.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins102592@\resistor 0402 6k8\.\3-2176325-5.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins102592@\resistor 0402 6k8\.\3-2176325-5.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,130)',
+ SECTION='';
+
+PART_NAME
+ R54 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS111720@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins111720@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins111720@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,550)',
+ SECTION='';
+
+PART_NAME
+ R55 '3-2176337-1_RESC1005X40N_220_RES-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS111765@RESISTOR 0402 3K3.3-2176337-1.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins111765@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins111765@\resistor 0402 3k3\.\3-2176337-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,560)',
+ SECTION='';
+
+PART_NAME
+ U10 'USBLC6-2SC6_SOT95P280X145-6N_USBLC6-2SC6_DIO-000008':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS101287@USBLC6-2SC6.USBLC6-2SC6.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins101287@\usblc6-2sc6\.\usblc6-2sc6.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins101287@\usblc6-2sc6\.\usblc6-2sc6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,10)',
+ SECTION='';
+
+PART_NAME
+ U2 'RA-02_LORA_MODULE_RA-02_LORA_RA-02_IC-000028':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS66715@RA-02_LORA.RA-02_LORA.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins66715@\ra-02_lora\.\ra-02_lora.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins66715@\ra-02_lora\.\ra-02_lora.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,230)',
+ SECTION='';
+
+PART_NAME
+ U3 'PCA9685PW_SOP65P640X110-28N_PCA9685PW_IC-000039':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS57269@PCA9685PW.PCA9685PW.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins57269@pca9685pw.\pca9685pw.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins57269@pca9685pw.\pca9685pw.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(180,450)',
+ SECTION='';
+
+PART_NAME
+ U4 'W25Q128JVSIQ_SOIC127P790X216-8N_W25Q128_IC-000040':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS72823@W25Q128.W25Q128JVSIQ.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins72823@w25q128.\w25q128jvsiq.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins72823@w25q128.\w25q128jvsiq.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(500,420)',
+ SECTION='';
+
+PART_NAME
+ U5 'INA186A3IDCKR_SOT65P210X110-6N_INA186A3IDCKR_IC-000007':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS7538@OP-AMP INA186A3IDCKR.INA186A3IDCKR.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins7538@\op-amp ina186a3idckr\.\ina186a3idckr.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins7538@\op-amp ina186a3idckr\.\ina186a3idckr.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(350,90)',
+ SECTION='';
+
+PART_NAME
+ U6 'AMS1117-33_SOT229P700X180-4N_AMS1117-3.3_IC-000006':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS67749@AMS1117-3.3.AMS1117-33.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins67749@\ams1117-3.3\.\ams1117-33.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins67749@\ams1117-3.3\.\ams1117-33.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,280)',
+ SECTION='';
+
+PART_NAME
+ U7 'TPS5430DDAR_CONV_TPS5430DDAR_TPS5430DDAR_IC-000016':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS64513@TPS5430DDAR.TPS5430DDAR.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins64513@tps5430ddar.\tps5430ddar.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page3_ins64513@tps5430ddar.\tps5430ddar.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(130,460)',
+ SECTION='';
+
+PART_NAME
+ U8 'ESP32-WROOM-32U_XCVR_ESP32-WROOM-32U_ESP32 WROOM 32U_IC-000041':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS85323@ESP32 WROOM 32U.ESP32-WROOM-32U.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins85323@\esp32 wroom 32u\.\esp32-wroom-32u.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins85323@\esp32 wroom 32u\.\esp32-wroom-32u.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(150,20)',
+ SECTION='';
+
+PART_NAME
+ U9 'CH340C_SOIC127P600X180-16N_CH340C_IC-000042':;
+
+SECTION_NUMBER 1
+ '@FMU POWER HUB.HUB_POWER(SCH_1):INS87637@CH340C.CH340C.NORMAL(CHIPS)':
+ C_PATH='@\fmu power hub\.hub_power(sch_1):ins87637@ch340c.\ch340c.normal\(chips)',
+ P_PATH='@\fmu power hub\.hub_power(sch_1):page2_ins87637@ch340c.\ch340c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1080,170)',
+ SECTION='';
+
+END.

@@ -1,0 +1,19 @@
+# Cadence temporary and backup files
+*.DSNlck
+*.lck
+*.DBK
+*.OBK
+*.jrl
+*.jrl,*
+*.log,*
+*,1
+*,2
+*,3
+signoise.run/
+stepFacetFiles4Map/
+#Taaa*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,240 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<STEP-3D-MAPPING revision="A" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Header lengthUnit="MM" placeOnPastemask="no"/>
+  <Body>
+    <MapItem package="RESC1105X40N">
+      <StepModel type="PRIMARY" file="Resistor 0402.STEP">
+        <Offset x="0.000000" y="0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="SOT-23">
+      <StepModel type="PRIMARY" file="SOT-23.STEP">
+        <Offset x="-0.000700" y="-0.000800" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="90.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="SOT95P280X145-6N">
+      <StepModel type="PRIMARY" file="SOT-23-6.STEP">
+        <Offset x="-0.000000" y="0.000000" z="1.050000"/>
+        <Rotation x="90.000" y="-0.000" z="180.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="AMPHENOL_10155435-00011LF">
+      <StepModel type="PRIMARY" file="USB Type-C 16 Pin.STEP">
+        <Offset x="0.000000" y="-0.200600" z="-0.087100"/>
+        <Rotation x="90.000" y="0.000" z="-0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="SOIC127P600X180-16N">
+      <StepModel type="PRIMARY" file="CH340C--3DModel-STEP-1.STEP">
+        <Offset x="-0.000000" y="0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="XCVR_ESP32-WROOM-32U">
+      <StepModel type="PRIMARY" file="ESP32-WROOM-32U--3DModel-STEP-418109.STEP">
+        <Offset x="0.000000" y="0.003200" z="0.000000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="CAPC3216X110N">
+      <StepModel type="PRIMARY" file="Tantalum 1206 10uF.STEP">
+        <Offset x="0.000000" y="0.000000" z="-0.100000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="CAPC2012X145N">
+      <StepModel type="PRIMARY" file="0603.step">
+        <Offset x="0.000000" y="0.000000" z="0.000000"/>
+        <Rotation x="0.000" y="0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="DIOM6959X245N">
+      <StepModel type="PRIMARY" file="SMCJ26A.STEP">
+        <Offset x="0.000000" y="-0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="CAP_EEEFK1E221P">
+      <StepModel type="PRIMARY" file="Aluminium Capacitor 8x10.5.STEP">
+        <Offset x="0.000000" y="0.000000" z="-0.013500"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="RESC6432X90N">
+      <StepModel type="PRIMARY" file="Resettable Fuse 1816.STEP">
+        <Offset x="-0.000000" y="-0.000000" z="0.850000"/>
+        <Rotation x="270.000" y="0.000" z="-0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="RESC1005X40N">
+      <StepModel type="PRIMARY" file="ERA-2APB103X.STEP">
+        <Offset x="0.000000" y="0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="XDCR_AT-0927-TT-2-R">
+      <StepModel type="PRIMARY" file="AT-0927-TT-2-R--3DModel-STEP-461651.STEP">
+        <Offset x="-0.018600" y="-0.002000" z="2.099900"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="IND_IHLP2525CZER150M01">
+      <StepModel type="PRIMARY" file="IHLP2525CZER150M01.STEP">
+        <Offset x="0.000000" y="-0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="WCAP-PSHP_8X117DXL">
+      <StepModel type="PRIMARY" file="Aluminium Capacitor 8x10.5.STEP">
+        <Offset x="0.000000" y="0.000000" z="0.020000"/>
+        <Rotation x="90.000" y="-0.000" z="180.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="AMASS_XT30UPB-M">
+      <StepModel type="PRIMARY" file="XT30UPB-M--3DModel-STEP-510211.STEP">
+        <Offset x="0.000000" y="0.000000" z="0.008400"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="CAPC1005X55N">
+      <StepModel type="PRIMARY" file="Capacitor Ceramic 100nF 16V 0402 CL05B104KO5NNNC.step">
+        <Offset x="0.000000" y="0.275000" z="0.250000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="CAP_EEEFP1V331AP">
+      <StepModel type="PRIMARY" file="Aluminium Capacitor 10x10.5.STEP">
+        <Offset x="0.000000" y="0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="DIOM4336X265N">
+      <StepModel type="PRIMARY" file="SMBJ26A-TR.STEP">
+        <Offset x="0.000000" y="0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="DO-214AC">
+      <StepModel type="PRIMARY" file="DO-214AC.STEP">
+        <Offset x="-2.250000" y="-1.100000" z="-0.183100"/>
+        <Rotation x="0.000" y="0.000" z="0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="LEDC2012X70N">
+      <StepModel type="PRIMARY" file="597-3305-607F.STEP">
+        <Offset x="-0.000000" y="0.000000" z="0.004100"/>
+        <Rotation x="90.000" y="0.000" z="-0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="CAPC3225X270N">
+      <StepModel type="PRIMARY" file="C1210C475K5RACTU.STEP">
+        <Offset x="-0.000000" y="-1.400000" z="1.250000"/>
+        <Rotation x="-0.000" y="0.000" z="-0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="CAPC1608X90N">
+      <StepModel type="PRIMARY" file="Capacitor 0603 100nF.STEP">
+        <Offset x="0.000000" y="-0.450000" z="0.405000"/>
+        <Rotation x="0.000" y="-0.000" z="-0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="SOT23">
+      <StepModel type="PRIMARY" file="SOT-23.STEP">
+        <Offset x="-0.000000" y="-0.012700" z="-0.000000"/>
+        <Rotation x="90.000" y="0.000" z="0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="SOT229P700X180-4N">
+      <StepModel type="PRIMARY" file="SOT-223-3L.STEP">
+        <Offset x="0.000000" y="0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="-0.000" z="90.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="AMASS_XT60PW-M">
+      <StepModel type="PRIMARY" file="XT60PW-M--3DModel-STEP-740395.STEP">
+        <Offset x="0.000000" y="0.005000" z="0.068700"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="JST_SM03B-SRSS-TBLFSN">
+      <StepModel type="PRIMARY" file="SM03B-SRSS-TB(LF)(SN)--3DModel-STEP-56544.STEP">
+        <Offset x="0.000000" y="-0.580000" z="-0.295000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="JST_SM04B-SRSS-TBLFSN">
+      <StepModel type="PRIMARY" file="SM04B-SRSS-TB(LF)(SN)--3DModel-STEP-269445.STEP">
+        <Offset x="0.000000" y="-0.580000" z="-0.295000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="SOT65P210X110-6N">
+      <StepModel type="PRIMARY" file="INA186A3IDCKR.STEP">
+        <Offset x="0.000000" y="-0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="-0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="JST_SM05B-SRSS-TBLFSN">
+      <StepModel type="PRIMARY" file="SM05B-SRSS-TB (LF)(SN)--3DModel-STEP-269445.STEP">
+        <Offset x="0.000000" y="0.150000" z="0.000000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="SOIC127P790X216-8N">
+      <StepModel type="PRIMARY" file="W25Q128JVSIQ.STEP">
+        <Offset x="0.000000" y="-0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="-0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="CONV_TPS5430DDAR">
+      <StepModel type="PRIMARY" file="SOIC-8.STEP">
+        <Offset x="0.000000" y="-0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="JST_SM08B-SRSS-TBLFSN">
+      <StepModel type="PRIMARY" file="SM08B-SRSS-TB (LF)(SN)--3DModel-STEP-269445.STEP">
+        <Offset x="0.000000" y="0.275000" z="1.500000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="MODULE_RA-02_LORA">
+      <StepModel type="PRIMARY" file="RA-02--3DModel-STEP-269445.STEP">
+        <Offset x="0.000000" y="0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="-0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    <MapItem package="SOP65P640X110-28N">
+      <StepModel type="PRIMARY" file="PCA9685PW.STEP">
+        <Offset x="0.000000" y="-0.000000" z="0.000000"/>
+        <Rotation x="90.000" y="0.000" z="0.000"/>
+        <MapColor colorIndex="-1" r="0.000000" g="0.000000" b="0.000000"/>
+        </StepModel>
+      </MapItem>
+    </Body>
+  </STEP-3D-MAPPING>
